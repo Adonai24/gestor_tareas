@@ -1,0 +1,15 @@
+{
+  "tareas": [
+    {
+      "id": 1,
+      "texto": "Probar JSON",
+      "hecho": true
+    },
+    {
+      "id": 2,
+      "texto": "tengo que termianr de estudiar",
+      "hecho": true
+    }
+  ],
+  "siguiente_id": 3
+}
